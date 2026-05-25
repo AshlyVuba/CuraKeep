@@ -521,15 +521,15 @@ export default function App() {
             <div>
               <div className="flex items-baseline gap-2">
                 <h1 className="text-[10px] uppercase tracking-[0.3em] text-[#666666] font-bold">
-                  Medical Data Extraction Engine
+                  Clinical Data Extraction & Safeguard
                 </h1>
                 <span className="bg-[#0F2222] text-[#4FD1C5] text-[9px] px-2 py-0.5 rounded border border-[#1A3A3A] font-mono tracking-widest font-semibold">
-                  AETHERMED-v4
+                  CURAKEEP-v4
                 </span>
               </div>
               <div className="flex items-center gap-3 mt-1">
                 <h2 className="text-2xl sm:text-3xl font-serif italic text-white leading-none">
-                  AetherMed OCR Console
+                  CuraKeep Dashboard
                 </h2>
               </div>
             </div>
@@ -1363,7 +1363,7 @@ export default function App() {
       {/* Persistent Patient Empathy Footer */}
       <footer className="border-t border-[#262626] py-8 text-center text-[10px] text-[#444444] uppercase tracking-widest font-mono px-4 bg-[#0A0A0A] mt-auto">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p>© 2026 Digital Health Wallet &bull; Clinical reasoning provided by AetherMed API.</p>
+          <p>© 2026 CuraKeep Digital Health Wallet &bull; Clinical reasoning provided by CuraKeep API.</p>
           <div className="flex items-center gap-4">
             <span className="text-[#4FD1C5]">● Verified</span>
             <span>● HIPAA Compliant</span>
