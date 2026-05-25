@@ -1,0 +1,6 @@
+{
+  "name": "Medical Data Extraction Engine",
+  "description": "An advanced clinical OCR and reasoning engine that extracts structured insights from handwritten or printed medical documents, clinic cards, prescriptions, and discharge summaries, translating clinical shorthand into clear, patient-friendly guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
